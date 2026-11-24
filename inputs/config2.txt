@@ -1,0 +1,7 @@
+debug=1
+disk_size=10
+block_size=100
+min_file_size=5000
+max_file_size=10000
+start_delay=30
+seed=111010001011100010001110111
