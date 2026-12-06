@@ -1,4 +1,10 @@
-debug=1
-min_file_size=5000
-max_file_size=10000
-seed=111010001011100010001110111
+disk_size=1
+block_size=8
+asignacion=0
+min_file_size=10
+max_file_size=100
+start_delay=8000
+create_delay=1000
+delete_delay=3000
+access_delay=2000
+seed=6

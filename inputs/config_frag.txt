@@ -1,0 +1,10 @@
+disk_size=1
+block_size=8
+asignacion=0
+min_file_size=40
+max_file_size=400
+start_delay=2500
+create_delay=1000
+delete_delay=1400
+access_delay=1500
+seed=9
